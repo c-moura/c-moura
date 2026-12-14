@@ -1,16 +1,19 @@
-## Hi there 👋
+# Cainã Moura
 
-<!--
-**c-moura/c-moura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer** · Campina Grande, PB 🇧🇷
 
-Here are some ideas to get you started:
+### 🇧🇷 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou desenvolvedor Python no **Observatório da Indústria do Estado da Paraíba (FIEPB)**. Gosto de automatizar tarefas repetitivas e criar ferramentas para coletar e analisar dados. Entre meus projetos estão a extração de dados de painéis do Power BI e a integração de assistentes de IA com ferramentas via MCP.
+
+### 🇺🇸 About me
+
+I’m a Python developer at **Observatório da Indústria do Estado da Paraíba (FIEPB)**, an industry research center in Brazil. I enjoy automating repetitive tasks and building tools to collect and analyze data. My projects include extracting data from Power BI dashboards and connecting AI assistants to tools through MCP.
+
+### Tecnologias e ferramentas · Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-086DD7?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E84E31?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=FCC624)
