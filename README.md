@@ -57,6 +57,7 @@ I’m a Python developer at **Observatório da Indústria do Estado da Paraíba 
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
+<!--
 ### Atividade no GitHub · GitHub Activity
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=c-moura&theme=transparent&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6)
@@ -65,3 +66,4 @@ I’m a Python developer at **Observatório da Indústria do Estado da Paraíba 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/c-moura/c-moura/output/github-snake-dark.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/c-moura/c-moura/output/github-snake.svg" width="100%" />
 </picture>
+-->
