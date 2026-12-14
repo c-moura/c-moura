@@ -28,14 +28,14 @@ I’m a Python developer at **Observatório da Indústria do Estado da Paraíba 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/c-moura/c-moura/output/github-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake.svg"
+    srcset="https://raw.githubusercontent.com/c-moura/c-moura/output/github-snake.svg"
   />
   <img
     alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake.svg"
+    src="https://raw.githubusercontent.com/c-moura/c-moura/output/github-snake.svg"
   />
 </picture>
